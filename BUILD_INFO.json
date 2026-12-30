@@ -1,0 +1,9 @@
+{
+  "name": "Plant World: Lemoo Garden",
+  "version": "0.2.0",
+  "builtAt": "2026-12-29T22:50:41.086Z",
+  "target": "microsoft",
+  "microsoftHost": "lemoo-plant-world-ms.ptptptptc.workers.dev",
+  "distMB": 99.9,
+  "note": "Microsoft Store PWA build (dist-ms); not uploaded."
+}

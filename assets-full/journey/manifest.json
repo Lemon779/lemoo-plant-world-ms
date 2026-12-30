@@ -1,0 +1,307 @@
+{
+ "game": "plant-world",
+ "pack": "journey-20261221",
+ "licence": "Original procedural LEMOO (PIL/numpy), commercial use, no credit",
+ "files": [
+  {
+   "path": "models3d/crown.glb",
+   "bytes": 81596,
+   "sha256": "ae79e4cb3a4f2b473167ffb5938ea273cb5a5298cbdb0118e793aca02609ec5b"
+  },
+  {
+   "path": "models3d/flower.glb",
+   "bytes": 58292,
+   "sha256": "c17af145e9b201e23e515350b659a56fbcc32202e3ea51ca6bc4d91e7f07e357"
+  },
+  {
+   "path": "models3d/gem.glb",
+   "bytes": 81592,
+   "sha256": "75019cef170660a5ebf4dbefec151831ff01fb11579985c167331973a8a50dd7"
+  },
+  {
+   "path": "models3d/heart.glb",
+   "bytes": 70216,
+   "sha256": "8d4558ba505dfc4ecb643bb811e82b7b01c1f8459acdb4ca4dd3f89b3ee43074"
+  },
+  {
+   "path": "models3d/leaf.glb",
+   "bytes": 81592,
+   "sha256": "974020e9f1a54472e365cdd0809e3c54cc1b0dcd04d150dfc839c363a490c624"
+  },
+  {
+   "path": "models3d/mushroom.glb",
+   "bytes": 58304,
+   "sha256": "9c66feabcbec33248a6fbaa84fc5a3acc571afe1921f1c36dce1e298e3444b4a"
+  },
+  {
+   "path": "models3d/orb.glb",
+   "bytes": 81588,
+   "sha256": "9aaee7670479c024a3510b9885f99449ae1aae681758f8af91f3da133a923b48"
+  },
+  {
+   "path": "models3d/pot.glb",
+   "bytes": 81568,
+   "sha256": "cde9e7e81ec274ce794c7ce54f51d6b14fe7f836eb2ff22fea0f07ee97e2fe03"
+  },
+  {
+   "path": "models3d/seed.glb",
+   "bytes": 70208,
+   "sha256": "0aa821284e8d1f71356b4bb74ce78428cc138faddb40a13348d35a2c36d2fccf"
+  },
+  {
+   "path": "models3d/sprout.glb",
+   "bytes": 58300,
+   "sha256": "e4f8b612ac2856103453df45d0c6c2059e88b6e37ae78735a2e833d134cdb5ed"
+  },
+  {
+   "path": "models3d/sun.glb",
+   "bytes": 70208,
+   "sha256": "7cfc96cc73c46af1b54a42e1b121db841cd3f9355e34da8914c712be4ee4c3c1"
+  },
+  {
+   "path": "models3d/watering.glb",
+   "bytes": 58308,
+   "sha256": "57f1b6895f407ee520ad2c102d26468d84692235e82ec6211f3149ef10a9296a"
+  },
+  {
+   "path": "textures-pbr/crown-ao.webp",
+   "bytes": 11168,
+   "sha256": "69f60f0c43eb9689b4ca69dce96aa9fe3665e091cbb7b312f70eacee097d04c9"
+  },
+  {
+   "path": "textures-pbr/crown-diffuse.webp",
+   "bytes": 334332,
+   "sha256": "507911eeeb263ff795150810f51d2895393576322e92ce6e6e48f0c6bdd5fadd"
+  },
+  {
+   "path": "textures-pbr/crown-normal.webp",
+   "bytes": 17954,
+   "sha256": "881dbf9ccdc18e480fe2f2413dc8ba22bbb770f6e312bfb3344c6a9808f5f9cc"
+  },
+  {
+   "path": "textures-pbr/crown-roughness.webp",
+   "bytes": 11030,
+   "sha256": "1c84a9d55c047b3e39ce3ecb85b59cadea79e5d8283307781e7da8ab58ecd541"
+  },
+  {
+   "path": "textures-pbr/flower-ao.webp",
+   "bytes": 11582,
+   "sha256": "66ac630a5a9052b206faff298bc72946b236752998d98a89c0d920f7539925a2"
+  },
+  {
+   "path": "textures-pbr/flower-diffuse.webp",
+   "bytes": 362170,
+   "sha256": "b352d23bba9b1ffdd43127a24736bec8497322efb24eb174b4a6d2eb417768b7"
+  },
+  {
+   "path": "textures-pbr/flower-normal.webp",
+   "bytes": 16962,
+   "sha256": "8ae3e7ea5582d481669c70a710f0e222fe6e8b0520e729dc2768c25123b8b1c6"
+  },
+  {
+   "path": "textures-pbr/flower-roughness.webp",
+   "bytes": 10864,
+   "sha256": "73acd5c1737c48b60e9e2f24865d6760e7fde547d1f151f2524eddabfffb6991"
+  },
+  {
+   "path": "textures-pbr/gem-ao.webp",
+   "bytes": 11494,
+   "sha256": "b9515c42f5df328642d0c3dca9694526c4b1320377b8e9a659db12d226dd250e"
+  },
+  {
+   "path": "textures-pbr/gem-diffuse.webp",
+   "bytes": 411502,
+   "sha256": "3f40988ae5785c76e86b81fc85a9f589018af4b59610858c2dcf4c2851f93123"
+  },
+  {
+   "path": "textures-pbr/gem-normal.webp",
+   "bytes": 16836,
+   "sha256": "3ab17619d3581ea552cc120d3486c9f55808e01b359aed2e822ab06349e087e8"
+  },
+  {
+   "path": "textures-pbr/gem-roughness.webp",
+   "bytes": 10874,
+   "sha256": "9a3e09053b7ab39cd6c66eb3cf9c5209fb3994b2f1709ce2ea8a5a2ffcc34b72"
+  },
+  {
+   "path": "textures-pbr/heart-ao.webp",
+   "bytes": 11228,
+   "sha256": "13fe3f0359bedee2589ac65935212d367593c5d82f73fbbebfe860f0eedbfc7d"
+  },
+  {
+   "path": "textures-pbr/heart-diffuse.webp",
+   "bytes": 392120,
+   "sha256": "6fd4feebc2210bb4c5753d3747d7cd8f6ffcc59c23db172184f16d8d215abe96"
+  },
+  {
+   "path": "textures-pbr/heart-normal.webp",
+   "bytes": 16910,
+   "sha256": "9e08b27dc4ce701802c1b3b007670f22c0e8cefdc0a38aea74466c6736edb703"
+  },
+  {
+   "path": "textures-pbr/heart-roughness.webp",
+   "bytes": 10824,
+   "sha256": "17e56a07f4724ad23ed9f98875ce4ce3fd9cbb0a8c2b638f18987570286bcad3"
+  },
+  {
+   "path": "textures-pbr/leaf-ao.webp",
+   "bytes": 11184,
+   "sha256": "8fd5d0216125f64d7143a53cd46fe5ad8807b09862ae75f39cc00b5df3148f56"
+  },
+  {
+   "path": "textures-pbr/leaf-diffuse.webp",
+   "bytes": 392126,
+   "sha256": "d6b4d7473b82acc15e8e69e4a65ef34545cfc22afdaa2527e1039b47faf03ea9"
+  },
+  {
+   "path": "textures-pbr/leaf-normal.webp",
+   "bytes": 16864,
+   "sha256": "a9cf115be37630aa060583ea8686e2de313b5813439bf12a2fb649ac210bfa22"
+  },
+  {
+   "path": "textures-pbr/leaf-roughness.webp",
+   "bytes": 11010,
+   "sha256": "48d8d60e0b4fea961076ee9f68883edb19b25f73f78dbb057eed75e358134e9c"
+  },
+  {
+   "path": "textures-pbr/mushroom-ao.webp",
+   "bytes": 11274,
+   "sha256": "7def5af6d11b0aecfe93ecd648f2150762f8cc0197fa4a876f6cde3ced25e927"
+  },
+  {
+   "path": "textures-pbr/mushroom-diffuse.webp",
+   "bytes": 372268,
+   "sha256": "e1f633de1969448fae4a2be6303067097596d87d82b94a724430303ba0064a4c"
+  },
+  {
+   "path": "textures-pbr/mushroom-normal.webp",
+   "bytes": 17020,
+   "sha256": "7b639428b11c470d1c3a8a6a7ee39b990984b041d4eff15674473a72f6e3ac96"
+  },
+  {
+   "path": "textures-pbr/mushroom-roughness.webp",
+   "bytes": 10980,
+   "sha256": "250edf45687f8dd0e36715d91b29f2373f2854cb0676b4a401fd25e02a6b7cd5"
+  },
+  {
+   "path": "textures-pbr/orb-ao.webp",
+   "bytes": 11452,
+   "sha256": "a79625d1b68d94f55d92d3d12f3d0a9810a0147f1c0e6df5b34a27b425771d01"
+  },
+  {
+   "path": "textures-pbr/orb-diffuse.webp",
+   "bytes": 373976,
+   "sha256": "2027cd2b9161e1f72a461627961480ca0d14b3f02cf45af047892d564153f73d"
+  },
+  {
+   "path": "textures-pbr/orb-normal.webp",
+   "bytes": 16798,
+   "sha256": "ad3cd05598c7b76375a340aca3694c10d437bcb9723c72fde41efeeccd84eb51"
+  },
+  {
+   "path": "textures-pbr/orb-roughness.webp",
+   "bytes": 10894,
+   "sha256": "7ad338df4ef4764d1a9c7eb577d835741afec1945578b2ff7e52f3c72486a867"
+  },
+  {
+   "path": "textures-pbr/pot-ao.webp",
+   "bytes": 11408,
+   "sha256": "a637a64275396f511d6fa462cbb3d66943032d9a5a262ba88cff9fbabab6eee8"
+  },
+  {
+   "path": "textures-pbr/pot-diffuse.webp",
+   "bytes": 338444,
+   "sha256": "f1d41178f8bbd5b73987d896dc56fcc5f056ef0c31c382098c75d8d62472ee6b"
+  },
+  {
+   "path": "textures-pbr/pot-normal.webp",
+   "bytes": 16958,
+   "sha256": "58955cb2a74003c39220c0a859c0351c08a46180dc261e257579782fffb992a8"
+  },
+  {
+   "path": "textures-pbr/pot-roughness.webp",
+   "bytes": 10942,
+   "sha256": "a396e757cb75c5150ad271401114dbed0e0d2b0ff668a8029adcf4ec70d7e617"
+  },
+  {
+   "path": "textures-pbr/seed-ao.webp",
+   "bytes": 11212,
+   "sha256": "adfcb2663f5aee01c833997217fbd0f0e1ac6e4730d4fe2df2b1b1e298011f9f"
+  },
+  {
+   "path": "textures-pbr/seed-diffuse.webp",
+   "bytes": 334780,
+   "sha256": "a8499affb2f0f7c0d86f21caf4c4fbe466863e77232343ccd3e4661b7c29e88f"
+  },
+  {
+   "path": "textures-pbr/seed-normal.webp",
+   "bytes": 17000,
+   "sha256": "7a334f3bd793546e4dfed00d40aade47b61f15b285f63df66fbc5c472a47e059"
+  },
+  {
+   "path": "textures-pbr/seed-roughness.webp",
+   "bytes": 10936,
+   "sha256": "a6722a7ce411cb788fae302dd013caee800dee50eabab8fd889030160f5cd70a"
+  },
+  {
+   "path": "textures-pbr/sprout-ao.webp",
+   "bytes": 11066,
+   "sha256": "7cf8a4f4b420fb8173b0150a4ea2c80586bcd06429c11aca5eec42447b80ee54"
+  },
+  {
+   "path": "textures-pbr/sprout-diffuse.webp",
+   "bytes": 416068,
+   "sha256": "e20554e961d3f3041f27f290f36eb985d6fbd77223eb63dccd8cdc43eab4ed19"
+  },
+  {
+   "path": "textures-pbr/sprout-normal.webp",
+   "bytes": 16998,
+   "sha256": "e96eefadf648b105a505beed69922b2d4e486aed91727d30ba268d3a202ae9e8"
+  },
+  {
+   "path": "textures-pbr/sprout-roughness.webp",
+   "bytes": 10980,
+   "sha256": "d09e8587c59d6731b48d0d01ebca833975d1fa8c69ff9e856d1fe2520e7d9abe"
+  },
+  {
+   "path": "textures-pbr/sun-ao.webp",
+   "bytes": 11592,
+   "sha256": "ad280ebdfc7ada5ea52867def2dee7682ceeef595ad2257aa6af43a4e594d687"
+  },
+  {
+   "path": "textures-pbr/sun-diffuse.webp",
+   "bytes": 383824,
+   "sha256": "7edcb870c286bdefe300b507b67bccdd80e11de9744ace00ef80129c88010082"
+  },
+  {
+   "path": "textures-pbr/sun-normal.webp",
+   "bytes": 17400,
+   "sha256": "2034d5d0edb9691ae6d1637a27049c11615bebbee192593436a04d3e55758de4"
+  },
+  {
+   "path": "textures-pbr/sun-roughness.webp",
+   "bytes": 10996,
+   "sha256": "ebc8b3eb55227001893912d148b3b41a7e7c7f1de76dd918629ff46cac8149d2"
+  },
+  {
+   "path": "textures-pbr/watering-ao.webp",
+   "bytes": 11512,
+   "sha256": "8311cf7b2c359676902425a786d46229de10b48f295533dc1464a315bb46170f"
+  },
+  {
+   "path": "textures-pbr/watering-diffuse.webp",
+   "bytes": 411552,
+   "sha256": "972095d6f3abb790e6eae677e6c12e81950147406babc2a7a545e96bba06d227"
+  },
+  {
+   "path": "textures-pbr/watering-normal.webp",
+   "bytes": 16938,
+   "sha256": "522398b95fe0d35e5f5023e22d25387ed3fd2efa5ef7aab31fd9754c293b836e"
+  },
+  {
+   "path": "textures-pbr/watering-roughness.webp",
+   "bytes": 10928,
+   "sha256": "87ac2822381290113590596de0cf9d72dca1a73d050c4896c0e054db5f8fa731"
+  }
+ ]
+}

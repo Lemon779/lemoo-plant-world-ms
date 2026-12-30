@@ -1,0 +1,152 @@
+{
+  "game": "plant-world",
+  "generated": "2026-12-22",
+  "note": "GLB/PBR inventory; runtime hien tai canvas2d chua nap GLTFLoader (khong three trong package.json) - khong khang dinh 3D runtime",
+  "count": 12,
+  "models": [
+    {
+      "name": "crown",
+      "file": "assets-full/models3d/crown.glb",
+      "bytes": 81596,
+      "magic": "glTF",
+      "sha256": "ae79e4cb3a4f2b47",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/crown-diffuse.webp",
+        "normal": "assets-full/textures-pbr/crown-normal.webp",
+        "roughness": "assets-full/textures-pbr/crown-roughness.webp"
+      }
+    },
+    {
+      "name": "flower",
+      "file": "assets-full/models3d/flower.glb",
+      "bytes": 58292,
+      "magic": "glTF",
+      "sha256": "c17af145e9b201e2",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/flower-diffuse.webp",
+        "normal": "assets-full/textures-pbr/flower-normal.webp",
+        "roughness": "assets-full/textures-pbr/flower-roughness.webp"
+      }
+    },
+    {
+      "name": "gem",
+      "file": "assets-full/models3d/gem.glb",
+      "bytes": 81592,
+      "magic": "glTF",
+      "sha256": "75019cef170660a5",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/gem-diffuse.webp",
+        "normal": "assets-full/textures-pbr/gem-normal.webp",
+        "roughness": "assets-full/textures-pbr/gem-roughness.webp"
+      }
+    },
+    {
+      "name": "heart",
+      "file": "assets-full/models3d/heart.glb",
+      "bytes": 70216,
+      "magic": "glTF",
+      "sha256": "8d4558ba505dfc4e",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/heart-diffuse.webp",
+        "normal": "assets-full/textures-pbr/heart-normal.webp",
+        "roughness": "assets-full/textures-pbr/heart-roughness.webp"
+      }
+    },
+    {
+      "name": "leaf",
+      "file": "assets-full/models3d/leaf.glb",
+      "bytes": 81592,
+      "magic": "glTF",
+      "sha256": "974020e9f1a54472",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/leaf-diffuse.webp",
+        "normal": "assets-full/textures-pbr/leaf-normal.webp",
+        "roughness": "assets-full/textures-pbr/leaf-roughness.webp"
+      }
+    },
+    {
+      "name": "mushroom",
+      "file": "assets-full/models3d/mushroom.glb",
+      "bytes": 58304,
+      "magic": "glTF",
+      "sha256": "9c66feabcbec3324",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/mushroom-diffuse.webp",
+        "normal": "assets-full/textures-pbr/mushroom-normal.webp",
+        "roughness": "assets-full/textures-pbr/mushroom-roughness.webp"
+      }
+    },
+    {
+      "name": "orb",
+      "file": "assets-full/models3d/orb.glb",
+      "bytes": 81588,
+      "magic": "glTF",
+      "sha256": "9aaee7670479c024",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/orb-diffuse.webp",
+        "normal": "assets-full/textures-pbr/orb-normal.webp",
+        "roughness": "assets-full/textures-pbr/orb-roughness.webp"
+      }
+    },
+    {
+      "name": "pot",
+      "file": "assets-full/models3d/pot.glb",
+      "bytes": 81568,
+      "magic": "glTF",
+      "sha256": "cde9e7e81ec274ce",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/pot-diffuse.webp",
+        "normal": "assets-full/textures-pbr/pot-normal.webp",
+        "roughness": "assets-full/textures-pbr/pot-roughness.webp"
+      }
+    },
+    {
+      "name": "seed",
+      "file": "assets-full/models3d/seed.glb",
+      "bytes": 70208,
+      "magic": "glTF",
+      "sha256": "0aa821284e8d1f71",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/seed-diffuse.webp",
+        "normal": "assets-full/textures-pbr/seed-normal.webp",
+        "roughness": "assets-full/textures-pbr/seed-roughness.webp"
+      }
+    },
+    {
+      "name": "sprout",
+      "file": "assets-full/models3d/sprout.glb",
+      "bytes": 58300,
+      "magic": "glTF",
+      "sha256": "e4f8b612ac285610",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/sprout-diffuse.webp",
+        "normal": "assets-full/textures-pbr/sprout-normal.webp",
+        "roughness": "assets-full/textures-pbr/sprout-roughness.webp"
+      }
+    },
+    {
+      "name": "sun",
+      "file": "assets-full/models3d/sun.glb",
+      "bytes": 70208,
+      "magic": "glTF",
+      "sha256": "7cfc96cc73c46af1",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/sun-diffuse.webp",
+        "normal": "assets-full/textures-pbr/sun-normal.webp",
+        "roughness": "assets-full/textures-pbr/sun-roughness.webp"
+      }
+    },
+    {
+      "name": "watering",
+      "file": "assets-full/models3d/watering.glb",
+      "bytes": 58308,
+      "magic": "glTF",
+      "sha256": "57f1b6895f407ee5",
+      "pbr": {
+        "diffuse": "assets-full/textures-pbr/watering-diffuse.webp",
+        "normal": "assets-full/textures-pbr/watering-normal.webp",
+        "roughness": "assets-full/textures-pbr/watering-roughness.webp"
+      }
+    }
+  ]
+}
